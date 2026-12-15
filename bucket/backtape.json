@@ -1,12 +1,12 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "Small compiled language that can be decompiled back into itself",
     "homepage": "https://github.com/BackTape-Language/backtape",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BackTape-Language/backtape/releases/download/v1.4.0/bt-windows-x64.zip",
-            "hash": "d340d7b5ec55ee8054391206b5bd4a953cc0d64eb170f3e81076036fb4401434"
+            "url": "https://github.com/BackTape-Language/backtape/releases/download/v1.5.0/bt-windows-x64.zip",
+            "hash": "be05371987e1d4bd68f8c51c68f676c4c18d081fb6d7d2c45d9bc8c6af7b7456"
         }
     },
     "bin": "bt.exe",
